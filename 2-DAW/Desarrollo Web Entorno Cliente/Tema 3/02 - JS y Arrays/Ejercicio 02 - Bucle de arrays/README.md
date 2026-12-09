@@ -29,4 +29,4 @@ Este ejercicio no incluye preguntas teóricas adicionales.
 
 ## Comprobaciones
 
-<!-- Escribe aquí tus pruebas y resultados. -->
+El consumo total es 6,3 kWh y el coste diario total es 1,134 €. Los equipos de 250 W y 450 W superan 1 kWh al día.

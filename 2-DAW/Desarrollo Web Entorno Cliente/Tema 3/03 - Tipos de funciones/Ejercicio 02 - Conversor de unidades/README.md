@@ -14,11 +14,7 @@ Un programa de una tienda de electrónica debe convertir temperaturas entre grad
 
 ## Preguntas y respuestas
 
-### 1. ¿Qué ocurriría si se eliminara el return de una versión escrita con llaves?
+### ¿Qué ocurre si quitamos return en una función con llaves?
+La operación se puede calcular, pero la función no devuelve su resultado y obtenemos undefined. Sin llaves, la expresión de la función flecha se devuelve de forma implícita.
 
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+0 °C son 32 °F, 100 °C son 212 °F y 32 °F son 0 °C.

@@ -21,11 +21,7 @@ const notas = [4.5, 7, 8.25, 3.75, 9, 6.5, 5, 2.5];
 
 ## Preguntas y respuestas
 
-### 1. ¿Qué diferencia hay entre transformar una colección, seleccionar elementos y calcular un único resultado agregado?
+### Transformar, seleccionar y agregar
+map transforma cada precio y devuelve un array nuevo. filter selecciona los precios que cumplen una condición. reduce acumula los precios para devolver un único total.
 
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+Se usa el array del ejercicio 9 porque así lo indica Moodle. Todos sus valores son menores de 20: no hay precios superiores a 30 ni productos de al menos 20. El total es 46,5 y la media 5,8125. El array original no cambia.

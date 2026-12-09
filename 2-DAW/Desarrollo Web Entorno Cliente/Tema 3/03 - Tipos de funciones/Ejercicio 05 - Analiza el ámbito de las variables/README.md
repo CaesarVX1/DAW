@@ -31,31 +31,17 @@ console.log(calcular());
 
 ## Preguntas y respuestas
 
-### 1. Sin ejecutar inicialmente, ¿qué valores se muestran por consola?
+### Valores del código original
+Muestra 100 y 70. La función usa su precio local de 80 y le resta 10.
 
-Respuesta:
+### ¿Por qué el precio global no cambia?
+El precio de dentro es otra variable, aunque se llame igual. No se asigna nada al global.
 
-### 2. ¿Por qué no se modifica la variable precio global?
+### Acceso a descuento desde fuera
+Da ReferenceError porque solo existe en aplicarDescuento. El try/catch permite observar el error y continuar.
 
-Respuesta:
+### Usar el precio global
+Al quitar la declaración local de precio, la función interna utiliza 100 y devuelve 90.
 
-### 3. Intenta acceder a descuento desde fuera de aplicarDescuento(). ¿Qué ocurre?
-
-Respuesta:
-
-### 4. Modifica el código para usar el precio global en la función interna. ¿Qué cambia?
-
-Respuesta:
-
-### 5. Añade una variable con el mismo nombre en otro ámbito. ¿Cuál se utiliza en cada caso?
-
-Respuesta:
-
-### 6. Distingue entre declarar una variable, acceder a ella y modificar su valor.
-
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+### Otro ámbito
+Dentro del bloque se muestra 50; fuera vuelve a mostrarse 100. Declarar crea una variable, acceder consulta su valor y modificar cambia el valor de una variable existente; una const no se puede reasignar.

@@ -14,15 +14,8 @@ Una tienda aplica un descuento opcional a sus pedidos. Cuando no se indica, debe
 
 ## Preguntas y respuestas
 
-### 1. Compara el parámetro predeterminado con comprobar manualmente si descuento vale undefined.
+### Comparación con undefined
+Las dos versiones dan 60 sin descuento y 54 con un descuento del 10 %. El parámetro predeterminado evita escribir el if.
 
-Respuesta:
-
-### 2. ¿Por qué calcularImporte(20, 3) debe funcionar correctamente?
-
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+### ¿Por qué funciona calcularImporte(20, 3)?
+El tercer argumento se omite y se usa el valor 0. Por eso se multiplican 20 por 3 sin aplicar descuento.

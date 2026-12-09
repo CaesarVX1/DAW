@@ -2,7 +2,7 @@
 
 [Actividad de Moodle](https://aulavirtual.murciaeduca.es/mod/assign/view.php?id=1536681)
 
-Cierre: 6 de noviembre de 2026, 00:00. Archivos iniciales sin resolver.
+Ejercicios resueltos y comprobados.
 
 - [Ejercicio 01. Calculadora de precios](<Ejercicio 01 - Calculadora de precios/README.md>)
 - [Ejercicio 02. Conversor de unidades](<Ejercicio 02 - Conversor de unidades/README.md>)

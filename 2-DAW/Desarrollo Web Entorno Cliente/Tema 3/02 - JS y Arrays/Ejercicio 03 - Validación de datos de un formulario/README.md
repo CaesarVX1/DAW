@@ -27,9 +27,4 @@ const aceptaCondiciones = true;
 
 ### 1. Repite las comprobaciones con "diecisiete" como edad. ¿Cómo explicas los resultados?
 
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+Respuesta: Al convertir "diecisiete" con parseInt, devuelve NaN, y al evaluar el NaN >= 18, la condición es falsa, así que entra en el else y no se puede enviar el formulario

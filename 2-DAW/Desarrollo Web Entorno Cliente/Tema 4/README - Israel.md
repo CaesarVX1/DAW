@@ -2,4 +2,7 @@
 
 Profesor: Israel. [Curso](https://aulavirtual.murciaeduca.es/course/view.php?id=25286).
 
-Este tema está publicado, pero no tiene ejercicios visibles en el curso de Israel en la fecha de revisión. Los archivos anteriores de esta carpeta se han conservado.
+- [01 - POO con JS](<01 - POO con JS/README.md>) · 3 ejercicios.
+- [02 - Patrones](<02 - Patrones/README.md>) · 2 ejercicios.
+
+Cada ejercicio tiene su propio `index.html`, `script.js` y `README.md`. El apartado «Respuesta:» está debajo del enunciado y de cada pregunta.

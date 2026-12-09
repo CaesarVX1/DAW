@@ -14,15 +14,8 @@ Se necesita una función capaz de sumar cualquier cantidad de números sin defin
 
 ## Preguntas y respuestas
 
-### 1. ¿Por qué arguments no está disponible de la misma forma en una función flecha?
+### ¿Por qué arguments es diferente en una flecha?
+Las funciones flecha no tienen su propio arguments. Si existe uno en una función exterior, lo heredan. Los parámetros resto sí pueden usarse en flechas.
 
-Respuesta:
-
-### 2. ¿Qué ventajas tiene cada solución: parámetros resto y arguments?
-
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+### Ventajas
+Los parámetros resto tienen nombre y son un array, por lo que resultan más claros. arguments permite consultar los argumentos en una función tradicional, pero no es un array completo. Ambas versiones devuelven 0, 7 y 15 en las pruebas.

@@ -25,9 +25,4 @@ const temperaturas = [18.5, 21, 23.5, 19, 16, 25, 22];
 
 ### 1. ¿Qué ocurre al utilizar temperaturas.at(-2)?
 
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+**Respuesta**: Al usar temperaturas.at(-2) lo que pasa es que devuelve el penúltimo elemento del array.

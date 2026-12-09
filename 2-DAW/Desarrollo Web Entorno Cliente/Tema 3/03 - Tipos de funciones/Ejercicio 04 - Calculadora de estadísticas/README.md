@@ -14,15 +14,8 @@ Un programa necesita calcular estadísticas básicas a partir de tres valores nu
 
 ## Preguntas y respuestas
 
-### 1. Compara Math.max() con una solución que use únicamente condicionales.
+### Math.max frente a condicionales
+Ambas versiones devuelven 10. Math.max es más corto; con if comparamos cada número con el mayor encontrado.
 
-Respuesta:
-
-### 2. ¿Cuáles de las funciones utilizadas son definidas por el usuario y cuáles son predefinidas?
-
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+### Funciones propias y predefinidas
+calcularMedia, calcularEstadisticas y mayorCondicional las definimos nosotros. Math.max y Math.round ya vienen en JavaScript. La suma es 23 y la media redondeada es 7,67.

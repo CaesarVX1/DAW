@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datos de una empresa</title>
+</head>
+<body>
+  <!-- César Valverde Pardo -->
+  <h1>Datos de una empresa</h1>
+  <form id="formulario" action="empresa.php" method="post">
+    <p><label>Nombre <input type="text" name="nombre" required></label></p>
+    <p><label>CIF <input type="text" name="cif" required></label></p>
+    <p><label>Dirección <input type="text" name="direccion" required></label></p>
+    <button type="submit">Enviar</button>
+  </form>
+  <pre id="resultado" role="status"></pre>
+  <script src="script.js"></script>
+</body>
+</html>

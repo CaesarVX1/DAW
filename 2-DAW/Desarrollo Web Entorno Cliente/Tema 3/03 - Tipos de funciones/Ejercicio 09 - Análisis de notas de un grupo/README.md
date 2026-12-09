@@ -21,11 +21,7 @@ const notas = [4.5, 7, 8.25, 3.75, 9, 6.5, 5, 2.5];
 
 ## Preguntas y respuestas
 
-### 1. ¿Qué diferencia hay entre obtener una nota y calcular un valor agregado de toda la colección?
+### Obtener una nota frente a agregar
+Obtener una nota es consultar un elemento concreto. Calcular un valor agregado es usar toda la colección para obtener un resumen, como la media.
 
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+La máxima es 9, la mínima 2,5, la media 5,8125 y hay 5 aprobados. Los puntos suspensivos pasan las notas como argumentos separados a Math.max y Math.min. Ninguna de estas funciones modifica el array.

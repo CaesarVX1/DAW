@@ -21,15 +21,8 @@ const temperaturas = [18.5, 21, 19.2, 25.4, 17.8];
 
 ## Preguntas y respuestas
 
-### 1. ¿Qué sucede al intentar acceder a un índice que no existe?
+### Índice que no existe
+Devuelve undefined. El array tenía inicialmente 5 elementos. Después de cambiar, añadir y eliminar queda [21, 20, 25.4, 17.8, 23].
 
-Respuesta:
-
-### 2. Modifica un elemento de una copia del array. ¿Se ve afectado el original?
-
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+### Modificar una copia
+Con [...temperaturas] se crea otro array. Al poner 99 en su primera posición, el original sigue empezando por 21.

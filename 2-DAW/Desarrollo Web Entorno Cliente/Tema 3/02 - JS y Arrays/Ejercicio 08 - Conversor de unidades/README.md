@@ -23,11 +23,7 @@ const distanciasKm = [1.5, 3, 7.2, 10, 0.8];
 
 ## Preguntas y respuestas
 
-### 1. ¿Qué devuelve map() y qué sucedería si el callback no incluyera return en una función con llaves?
+### ¿Qué devuelve map()? ¿Qué pasa sin return con llaves?
+Devuelve un array nuevo con el resultado del callback para cada elemento. Si usamos llaves y no escribimos return, cada llamada devuelve undefined y el nuevo array contiene esos valores.
 
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+Las tres conversiones dan [1500, 3000, 7200, 10000, 800]. El original conserva los kilómetros.

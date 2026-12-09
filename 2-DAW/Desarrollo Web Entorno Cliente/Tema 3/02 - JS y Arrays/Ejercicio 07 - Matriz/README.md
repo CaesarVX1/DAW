@@ -27,4 +27,4 @@ Este ejercicio no incluye preguntas teóricas adicionales.
 
 ## Comprobaciones
 
-<!-- Escribe aquí tus pruebas y resultados. -->
+Totales iniciales por aula: 3, 4 y 7; por tipo: 3, 3, 5 y 3. El aula de índice 2 tiene más incidencias y hay 2 posiciones mayores que 2. Tras añadir [2, 3, 1, 0], los totales por tipo son 5, 6, 6 y 3.

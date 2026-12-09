@@ -17,7 +17,7 @@ productos.shift();
 ### 3. ¿Qué diferencia hay entre push() y unshift()?
 **Respuesta**:
 - **Push**: Lo que haces es añadir el objeto definido entre paréntesis al final del array (Última posición).
-- **Shift**: Lo que hace es añadir el objeto entre paréntesis al inicio del array
+- **Unshift**: Lo que hace es añadir el objeto entre paréntesis al inicio del array
 
 ### 4. ¿Qué diferencia hay entre pop() y shift()?
 **Respuesta**:

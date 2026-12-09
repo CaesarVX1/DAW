@@ -2,7 +2,7 @@
 
 [Actividad de Moodle](https://aulavirtual.murciaeduca.es/mod/assign/view.php?id=1535699)
 
-Cierre: 5 de noviembre de 2026, 00:00. Archivos iniciales sin resolver.
+Ejercicios resueltos y comprobados.
 
 - [Ejercicio 01. Registro de temperaturas](<Ejercicio 01 - Registro de temperaturas/README.md>)
 - [Ejercicio 02. Bucle de arrays](<Ejercicio 02 - Bucle de arrays/README.md>)

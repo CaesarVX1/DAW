@@ -26,11 +26,7 @@ const equipos = [
 
 ## Preguntas y respuestas
 
-### 1. ¿Por qué es necesario devolver un objeto en cada llamada al callback?
+### ¿Por qué devolver un objeto en cada callback?
+Porque cada posición del nuevo array debe guardar juntas las propiedades de un equipo. El objeto nuevo conserva nombre y ram y calcula precioIVA y categoria. No asignamos valores al objeto original, así que sus precios siguen siendo 450, 700, 300 y 1100.
 
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+Los precios con IVA son 544,50; 847; 363 y 1331 €. Las categorías son Media, Media, Básica y Alta.

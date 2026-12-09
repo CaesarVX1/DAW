@@ -14,8 +14,4 @@ Una tienda en línea necesita calcular el precio final de sus productos aplicand
 
 ## Preguntas y respuestas
 
-Este ejercicio no incluye preguntas teóricas adicionales.
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+Las dos versiones reciben los datos como parámetros y dan los mismos precios: 80, 45 y 80 €. No usan variables globales para guardar los parámetros.

@@ -24,11 +24,5 @@ const temperaturas = [18, 22, 31, 27, 14, 35, 29, 12, 30];
 
 ## Preguntas y respuestas
 
-### 1. Reto: repite el recorrido con for...of. ¿Cómo se comparan las dos soluciones?
-
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+### ¿Cómo se comparan las dos soluciones?
+Ambas dan 3 temperaturas inferiores a 20, 4 entre 20 y 30 y 2 superiores a 30. La máxima es 35 y la mínima 12; ninguna supera 40. Con for usamos el índice y con for...of obtenemos directamente cada temperatura.

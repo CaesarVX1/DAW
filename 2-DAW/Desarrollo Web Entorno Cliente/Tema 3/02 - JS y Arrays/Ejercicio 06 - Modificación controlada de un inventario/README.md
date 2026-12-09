@@ -25,9 +25,6 @@ const stock = [12, 0, 5, 3, 0, 18, 2];
 
 ### 1. ¿Qué diferencia hay entre modificar stock[i] y asignar const copia = stock?
 
-Respuesta:
-
-
-## Comprobaciones
-
-<!-- Escribe aquí tus pruebas y resultados. -->
+**Respuesta**: 
+- **Modificar stock[i] = valor**: cambia directamente el dato dentro del array original, aunque el array esté declarado con "const" (impide reasignar la variable entera, pero no impide modificar los elementos de dentro).
+- **Asignar const copia** = stock: NO crea un array nuevo, solo copia la referencia. Ambas variables apuntan al mismo array, por lo que si cambias algo en "copia", también cambia en "stock". Para hacer una copia real hay que usar [...stock]

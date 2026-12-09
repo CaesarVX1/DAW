@@ -28,9 +28,8 @@ const cuentaActiva = true;
 
 ### 1. Declara una variable dentro de un bloque. ¿Desde dónde se puede utilizar?
 
-Respuesta:
-
+Respuesta: Si creamos una variable dentro de un bloque, y luego la usamos fuera, da error porque las variables que se crean en bloque (la let y const, no hablemos de la var), solo existen ahí.
 
 ## Comprobaciones
 
-<!-- Escribe aquí tus pruebas y resultados. -->
+Probados usuario no registrado (Carlos), menor de edad (15), cuenta inactiva y acceso correcto (Marta, 19, activa). Fuera del bloque, typeof mensajeBloque devuelve undefined.
