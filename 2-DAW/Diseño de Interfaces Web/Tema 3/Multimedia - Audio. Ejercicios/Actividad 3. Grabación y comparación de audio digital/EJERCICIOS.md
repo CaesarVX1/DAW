@@ -13,6 +13,8 @@
 4. Si grabas en otro dispositivo, transfiere el audio al ordenador mediante cable USB.
 5. Importa la grabación en Audacity.
 
+- Como las grabadoras que he intentado me dan el audio ya procesado, he usado un TTS local que descarga los archivos en WAV para salir del paso con esta tarea
+
 ## Parte 2. Creación de tres versiones
 
 | Archivo | Frecuencia de muestreo | Profundidad de bits | Canales |
@@ -27,39 +29,39 @@ Exporta los tres WAV desde la misma grabación. Usa el audio A como referencia p
 
 | Característica | Audio A | Audio B | Audio C |
 | --- | --- | --- | --- |
-| Tamaño del archivo | | | |
-| Duración | | | |
-| Frecuencia de muestreo | | | |
-| Profundidad de bits | | | |
-| Canales | | | |
+| Tamaño del archivo | 4.65MB | 2.32MB | 2.32MB |
+| Duración | 00:00:55s | 00:00:55s | 00:00:55s |
+| Frecuencia de muestreo | 44100Hz | 22050Hz | 44100Hz |
+| Profundidad de bits | 16bits | 16bits | 8bits |
+| Canales | Mono | Mono | Mono |
 
 ### 1. ¿Qué archivo ocupa más espacio?
 
-**Respuesta:**
+**Respuesta.** El audio A ocupa más, con 4,65 MB. Los audios B y C duran lo mismo y ocupan 2,32 MB cada uno.
 
 ### 2. ¿Qué diferencia hay entre los archivos A y B?
 
-**Respuesta:**
+**Respuesta.** A tiene una frecuencia de muestreo de 44 100 Hz y B de 22 050 Hz. B toma la mitad de muestras por segundo.
 
 ### 3. ¿Qué diferencia hay entre los archivos A y C?
 
-**Respuesta:**
+**Respuesta.** A usa 16 bits por muestra y C usa 8 bits. Los dos están en mono y tienen una frecuencia de muestreo de 44 100 Hz. C guarda cada muestra con menos precisión.
 
 ### 4. ¿Se aprecia alguna diferencia al escuchar los tres archivos?
 
-**Respuesta:**
+**Respuesta.** Entre A y B es difícil ver gran diferencia, pero en el C, hay un ruido de fondo raro, como de "distorsión?"
 
 ### 5. ¿Qué efecto tiene reducir la frecuencia de muestreo?
 
-**Respuesta:**
+**Respuesta.** Se guardan menos muestras por segundo, ocupa menos el archivo. También baja la frecuencia máxima que se puede conservar y se pierden parte de los sonidos.
 
 ### 6. ¿Qué efecto tiene reducir la profundidad de bits?
 
-**Respuesta:**
+**Respuesta.** Hay menos niveles para representar el volumen de cada muestra. Esto reduce el tamaño del archivo, pero hace que haya ruidos que se puedan escuchar más.
 
 ### 7. ¿Qué configuración elegirías para publicar una grabación de voz en una página web?
 
-**Respuesta:**
+**Respuesta.** De las tres, elegiría la del audio B (22 050 Hz, 16 bits y mono). Para una narración, esa frecuencia suele ser suficiente para que se entienda la voz. Ocupa la mitad que A y conserva los 16 bits, que ayudan a reducir el ruido frente a la versión de 8 bits.
 
 ## Entrega
 
